@@ -1,5 +1,10 @@
 # PULSE Alert Engine — Rules & Routing Demo
 
+## Live demo
+
+https://upwork-demo-w1225-web-development.vercel.app
+
+
 A working preview of Stages 1 and 2 of the PULSE build: job rows shaped exactly like the
 **PULSE Pipeline** sheet go through a deterministic rules engine, every triggered alert is routed
 to a named PM or coordinator, and a test alert can be sent through **Microsoft 365 (Graph
